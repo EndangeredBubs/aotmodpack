@@ -3,6 +3,7 @@
 ## Render Distance
 
 Voxy is disabled by default. If you want an insane render distance, go to Video Settings and enable Voxy.
+Voxy Server Side is also disabled by default. If you want an insane render distance on a server and that server also has VSS, go to Video Settings and enable VSS.
 
 ## Resource Packs
 
