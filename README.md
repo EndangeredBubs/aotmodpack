@@ -34,7 +34,7 @@ If you don't like the default connected textures like glass, disable the followi
 
 ## Particles
 
-Subtle Effects, Visuality, and Particle Rain all add custom particles. You can toggle these effects on or off through their in-game configuration menus.
+Subtle Effects, Visuality, Particle Rain, Falling Leaves, and Explosive Enhancement all add custom particles. You can toggle these effects on or off through their in-game configuration menus.
 
 ### Don't Like the Running Particles?
 
